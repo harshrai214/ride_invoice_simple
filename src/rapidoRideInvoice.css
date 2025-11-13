@@ -1,0 +1,92 @@
+.input-section-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  background: #f4f7fb;
+  font-family: 'Poppins', sans-serif;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+/* Make it wider and more prominent */
+.input-card {
+  background: #ffffff;
+  padding: 40px 60px;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  width: 80%; /* was 420px — now dynamic width */
+  max-width: 900px; /* cap it for large screens */
+  transition: all 0.3s ease-in-out;
+}
+
+/* Title styling */
+.input-card h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Input and label layout */
+.input-card label {
+  display: contents;
+  flex-direction: column;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.input-card input,
+.input-card textarea {
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-top: 6px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-card input:focus,
+.input-card textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+/* Buttons */
+.input-card button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease-in-out;
+}
+
+.input-card button:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+/* Arrange the two bottom buttons */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+/* Responsive layout: show inputs in 2 columns on larger screens */
+@media (min-width: 768px) {
+  .input-card > div:not(.button-row):not(:first-child) {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+  }
+}
