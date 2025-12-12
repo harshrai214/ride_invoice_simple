@@ -101,7 +101,7 @@ export default function RapidoRideInvoice() {
   }
 
   return (
-    <div style={{ padding: 20, fontFamily: "Arial, Helvetica, sans-serif" }}>
+    <div style={{ padding: 30, fontFamily: "Arial, Helvetica, sans-serif" }}>
 
 
 
